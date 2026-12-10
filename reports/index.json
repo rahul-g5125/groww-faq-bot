@@ -1,0 +1,10 @@
+{
+  "collection": "facts-stage-7dc66f0ad4c846c0b4eb3ee4ab583f52",
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "passages": 8,
+  "parents": 8,
+  "max_tokens": 197,
+  "fallback_groups": [],
+  "gaps": []
+}

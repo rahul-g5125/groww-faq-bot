@@ -1,0 +1,168 @@
+{
+  "source": "https://portal.amfiindia.com/spages/NAVAll.txt",
+  "observed_on": "2026-12-07",
+  "variants": {
+    "ICICI Prudential ELSS Tax Saver Fund": [
+      {
+        "amfi_code": "100353",
+        "plan": "Regular Plan",
+        "option": "IDCW",
+        "isin_growth_or_payout": "INF109K01FN1",
+        "isin_reinvestment": "INF109K01472"
+      },
+      {
+        "amfi_code": "100354",
+        "plan": "Regular Plan",
+        "option": "Growth",
+        "isin_growth_or_payout": "INF109K01464",
+        "isin_reinvestment": null
+      },
+      {
+        "amfi_code": "120592",
+        "plan": "Direct Plan",
+        "option": "Growth",
+        "isin_growth_or_payout": "INF109K01Y31",
+        "isin_reinvestment": null
+      },
+      {
+        "amfi_code": "120593",
+        "plan": "Direct Plan",
+        "option": "IDCW",
+        "isin_growth_or_payout": "INF109K01Y15",
+        "isin_reinvestment": "INF109K01Y23"
+      }
+    ],
+    "ICICI Prudential Liquid Fund": [
+      {
+        "amfi_code": "103340",
+        "plan": "Regular Plan",
+        "option": "Growth",
+        "isin_growth_or_payout": "INF109K01VQ1",
+        "isin_reinvestment": null
+      },
+      {
+        "amfi_code": "103342",
+        "plan": "Regular Plan",
+        "option": "Weekly IDCW",
+        "isin_growth_or_payout": "INF109K01VS7",
+        "isin_reinvestment": null
+      },
+      {
+        "amfi_code": "103343",
+        "plan": "Regular Plan",
+        "option": "Daily IDCW",
+        "isin_growth_or_payout": "INF109K01VP3",
+        "isin_reinvestment": null
+      },
+      {
+        "amfi_code": "115505",
+        "plan": "Regular Plan",
+        "option": "IDCW Others",
+        "isin_growth_or_payout": "INF109K01VU3",
+        "isin_reinvestment": "INF109K01VT5"
+      },
+      {
+        "amfi_code": "120188",
+        "plan": "Direct Plan",
+        "option": "Daily IDCW",
+        "isin_growth_or_payout": null,
+        "isin_reinvestment": "INF109K01Q15"
+      },
+      {
+        "amfi_code": "120190",
+        "plan": "Direct Plan",
+        "option": "Weekly IDCW",
+        "isin_growth_or_payout": "INF109K01Q98",
+        "isin_reinvestment": null
+      },
+      {
+        "amfi_code": "120191",
+        "plan": "Direct Plan",
+        "option": "IDCW",
+        "isin_growth_or_payout": "INF109K01Q31",
+        "isin_reinvestment": "INF109K01Q23"
+      },
+      {
+        "amfi_code": "120197",
+        "plan": "Direct Plan",
+        "option": "Growth",
+        "isin_growth_or_payout": "INF109K01Q49",
+        "isin_reinvestment": null
+      }
+    ],
+    "ICICI Prudential Balanced Advantage Fund": [
+      {
+        "amfi_code": "104685",
+        "plan": "Regular Plan",
+        "option": "Growth",
+        "isin_growth_or_payout": "INF109K01BH2",
+        "isin_reinvestment": null
+      },
+      {
+        "amfi_code": "104686",
+        "plan": "Regular Plan",
+        "option": "IDCW",
+        "isin_growth_or_payout": "INF109K01EG8",
+        "isin_reinvestment": "INF109K01BG4"
+      },
+      {
+        "amfi_code": "120376",
+        "plan": "Direct Plan",
+        "option": "IDCW",
+        "isin_growth_or_payout": "INF109K010B4",
+        "isin_reinvestment": "INF109K011B2"
+      },
+      {
+        "amfi_code": "120377",
+        "plan": "Direct Plan",
+        "option": "Growth",
+        "isin_growth_or_payout": "INF109K012B0",
+        "isin_reinvestment": null
+      },
+      {
+        "amfi_code": "122168",
+        "plan": "Regular Plan",
+        "option": "Monthly IDCW",
+        "isin_growth_or_payout": "INF109K018W3",
+        "isin_reinvestment": "INF109K017W5"
+      },
+      {
+        "amfi_code": "122236",
+        "plan": "Direct Plan",
+        "option": "Monthly IDCW",
+        "isin_growth_or_payout": "INF109K016W7",
+        "isin_reinvestment": "INF109K015W9"
+      }
+    ],
+    "ICICI Prudential Nifty 50 Index Fund": [
+      {
+        "amfi_code": "101349",
+        "plan": "Regular Plan",
+        "option": "Cumulative",
+        "isin_growth_or_payout": "INF109K01PI0",
+        "isin_reinvestment": null
+      },
+      {
+        "amfi_code": "120620",
+        "plan": "Direct Plan",
+        "option": "Cumulative",
+        "isin_growth_or_payout": "INF109K012M7",
+        "isin_reinvestment": null
+      },
+      {
+        "amfi_code": "135390",
+        "plan": "Regular Plan",
+        "option": "IDCW",
+        "isin_growth_or_payout": "INF109KB1NN7",
+        "isin_reinvestment": "INF109KB1NO5"
+      },
+      {
+        "amfi_code": "135391",
+        "plan": "Direct Plan",
+        "option": "IDCW",
+        "isin_growth_or_payout": "INF109KB1NL1",
+        "isin_reinvestment": "INF109KB1NM9"
+      }
+    ]
+  }
+}

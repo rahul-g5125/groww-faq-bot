@@ -1,0 +1,34 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      CHROMA_URL: http://chroma:8000
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import httpx, os; httpx.get('http://127.0.0.1:8000/api/catalogue', timeout=3).raise_for_status(); httpx.get(os.environ['CHROMA_URL'] + '/api/v2/heartbeat', timeout=3).raise_for_status()"
+      interval: 30s
+      timeout: 8s
+      retries: 3
+      start_period: 25s
+    depends_on:
+      - chroma
+    volumes:
+      - catalogue:/state
+  chroma:
+    image: chromadb/chroma:1.0.20@sha256:f9cef32d15ba51e15a7d288d0e0086607921c8761ed6717d722e2c055e04798b
+    ports:
+      - "127.0.0.1:18000:8000"
+    environment:
+      ANONYMIZED_TELEMETRY: "FALSE"
+      CHROMA_PERSIST_PATH: /data
+    volumes:
+      - vectors:/data
+volumes:
+  catalogue:
+  vectors:

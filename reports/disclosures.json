@@ -1,0 +1,729 @@
+{
+  "checked_on": "2026-12-08",
+  "blocks": [
+    {
+      "url": "https://portal.amfiindia.com/spages/SSD_2082.pdf",
+      "scheme": "icici_balanced_advantage",
+      "field": "exit_load",
+      "format": "pdf",
+      "page": 1,
+      "locator": "page 1",
+      "scheme_wide": true,
+      "authority": 2,
+      "id": "b001",
+      "text": "22 Exit Load (if applicable) • NIL - If units purchased or switched in from another scheme of the Fund are redeemed or switched out upto 30% of the units(the limit) purchased or switched within 1 year from the date of allotment. • 1% of the applicable NAV - If units purchased orswitched in from another scheme of the Fund are redeemed or switched out in excess of the limit within 1 year from the date ofallotment. • NIL - If units purchased or switched in from another scheme of the Fund are redeemed or switched out after 1 yearfrom the date of allotment.",
+      "version": "e3f2db09092633790693a51f42871a1f0b9e34ee4118c4cd56eb2ce15c58b7f0",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "url": "https://portal.amfiindia.com/spages/SSD_2082.pdf",
+      "scheme": "icici_balanced_advantage",
+      "field": "primary_benchmark",
+      "format": "pdf",
+      "page": 1,
+      "locator": "page 1",
+      "scheme_wide": true,
+      "authority": 2,
+      "id": "b002",
+      "text": "16 Benchmark (Tier 1) CRISIL Hybrid 50+50 Moderate Index",
+      "version": "e3f2db09092633790693a51f42871a1f0b9e34ee4118c4cd56eb2ce15c58b7f0",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "url": "https://www.icicipruamc.com/blob/downloads/Key%20Information%20Memorandum%28KIM%29/ICICI%20Prudential%20Liquid%20Fund%20New.pdf",
+      "scheme": "icici_liquid",
+      "field": "scheme_riskometer",
+      "format": "pdf",
+      "page": 1,
+      "locator": "page 1",
+      "scheme_wide": true,
+      "authority": 2,
+      "reporting_period": "2025-09-30",
+      "id": "b003",
+      "text": "The risk of the scheme is low to moderate",
+      "version": "ccca6d7320a978d759a7c169ca041811b4d84fc3a6d7f075a29bf18d28b9f20b",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "id": "b010",
+      "scheme": "icici_liquid",
+      "url": "https://www.icicipruamc.com/blob/downloads/Key%20Information%20Memorandum%28KIM%29/ICICI%20Prudential%20Liquid%20Fund%20New.pdf",
+      "format": "pdf",
+      "field": "exit_load",
+      "scheme_wide": true,
+      "page": 4,
+      "locator": "page 4, Expenses of the Scheme",
+      "authority": 2,
+      "text": "Exit Load for redemption/switch on applicable NAV on the basis of the investment period from the date of allotment of units Exit Load shall be levied on investors within 7 days of their investment in the scheme on graded basis as under: Day at which investor exits from the scheme from date of allotment Exit Load as a % of redemption proceeds Day 1 0.0070% Day 2 0.0065% Day 3 0.0060% Day 4 0.0055% Day 5 0.0050% Day 6 0.0045% Day 7 onwards 0.0000% Any redemption/switch arising out of excess holding by an investor beyond 25% of the net assets of the Scheme in the manner envisaged paragraph 6.11.1.1 (b) of the Master Circular, such redemption / switch will not be subject to exit load.",
+      "version": "ccca6d7320a978d759a7c169ca041811b4d84fc3a6d7f075a29bf18d28b9f20b",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "url": "https://www.icicipruamc.com/blob/sebi-repo/Advertisements/2026/October/Filing%20date%2009-10-2026/Release%20date%2006-10-2026/Advertisements/Annexure%206%20-%20Big%20Factsheet.pdf",
+      "scheme": "icici_elss",
+      "field": "scheme_name",
+      "format": "pdf",
+      "page": 22,
+      "locator": "page 22",
+      "scheme_wide": true,
+      "authority": 2,
+      "effective_on": "2026-08-26",
+      "id": "b004",
+      "text": "The name of the Scheme has been changed from ICICI Prudential ELSS Tax Saver Fund to ICICI Prudential ELSS – Tax Saver Fund with effect from August 26, 2026.",
+      "version": "068736912873b86266e64117b9a0c6f91f3a37db268b5426c1bea555fa1baea4",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "url": "https://digitalfactsheet.icicipruamc.com/passive/pdf/passive-fund-factsheet-march-2026.pdf",
+      "scheme": "icici_nifty_50_index",
+      "field": "scheme_riskometer",
+      "format": "pdf",
+      "page": 47,
+      "locator": "page 47",
+      "scheme_wide": true,
+      "authority": 2,
+      "reporting_period": "2026-03",
+      "id": "b005",
+      "text": "The risk of the scheme is very high",
+      "version": "6c5f511f35bb5fd156316d4eee3372de5909d9422609065b2b04cef9d84956ef",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "id": "b009",
+      "scheme": "icici_nifty_50_index",
+      "field": "ter",
+      "plan": "Direct Plan",
+      "measure": "total",
+      "url": "https://digitalfactsheet.icicipruamc.com/passive/pdf/passive-fund-factsheet-march-2026.pdf",
+      "format": "pdf",
+      "page": 47,
+      "locator": "page 47, Scheme Details",
+      "notes": [
+        "@@ Total Expense Ratio is as on the last business day of the month\\."
+      ],
+      "authority": 1,
+      "reporting_period": "2026-03",
+      "text": "Total Expense Ratio @@ : Other : 0.41% p. a. Direct : 0.20% p. a. @@ Total Expense Ratio is as on the last business day of the month.",
+      "version": "6c5f511f35bb5fd156316d4eee3372de5909d9422609065b2b04cef9d84956ef",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "url": "https://investor.sebi.gov.in/secure_ur_inv_account.html",
+      "scheme": null,
+      "field": "privacy",
+      "format": "html",
+      "locator": "Secure Your Investment Account, opening paragraph",
+      "authority": 1,
+      "id": "b006",
+      "text": "Never Share Your Password.",
+      "version": "6317d9552e9e35d66db342809e884bd19744300879cf059039a55439a489bf37",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "url": "https://investor.sebi.gov.in/understanding_mf.html",
+      "scheme": null,
+      "field": "education",
+      "format": "html",
+      "locator": "education",
+      "authority": 1,
+      "id": "b007",
+      "text": "Understanding Mutual Funds",
+      "version": "5948c9a6bc76115d64367695c3847067adea822bc6bf48033ca7107fad537d05",
+      "checked_on": "2026-12-08"
+    }
+  ],
+  "gaps": [
+    {
+      "url": "https://www.hdfcfund.com/services/additional-info/request-statement",
+      "reason": "HTTP 403"
+    }
+  ],
+  "verification_gaps": [
+    "Dated plan-specific TER rows for all four schemes",
+    "Operative terms and applicable addenda for each scheme",
+    "Current dated field disclosures for ELSS and Nifty 50 Index Fund. Historical textual references are registered.",
+    "Applicable ICICI account, realised-gains and ELSS tax statement instructions"
+  ],
+  "fields": {
+    "icici_elss": {
+      "100353": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "100354": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "120592": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "120593": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      }
+    },
+    "icici_liquid": {
+      "103340": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "103342": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "103343": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "115505": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "120188": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "120190": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "120191": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "120197": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      }
+    },
+    "icici_balanced_advantage": {
+      "104685": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "104686": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "120376": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "120377": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "122168": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "122236": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      }
+    },
+    "icici_nifty_50_index": {
+      "101349": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "120620": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "135390": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      },
+      "135391": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      }
+    }
+  }
+}

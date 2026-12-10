@@ -1,0 +1,26 @@
+[
+  {
+    "scheme": "ICICI Prudential ELSS Tax Saver Fund",
+    "field": "elss_lock_in",
+    "value": "3 years",
+    "as_of": "2025-07",
+    "source": "https://www.icicipruamc.com/blob/sebi-repo/Advertisements/2025/July/Filing%20Date%2022-07-2025/Release%20date%2021-07-2025/Advertisements/Annexure%2011%20-%20Presentation%20on%20various%20schemes.pdf#page=42",
+    "checked_on": "2026-12-08"
+  },
+  {
+    "scheme": "ICICI Prudential Liquid Fund",
+    "field": "scheme_riskometer",
+    "value": "Low to moderate",
+    "as_of": "2025-09-30",
+    "source": "https://www.icicipruamc.com/blob/downloads/Key%20Information%20Memorandum%28KIM%29/ICICI%20Prudential%20Liquid%20Fund%20New.pdf#page=1",
+    "checked_on": "2026-12-08"
+  },
+  {
+    "scheme": "ICICI Prudential Balanced Advantage Fund",
+    "field": "primary_benchmark",
+    "value": "CRISIL Hybrid 50+50 Moderate Index",
+    "as_of": null,
+    "source": "https://portal.amfiindia.com/spages/SSD_2082.pdf#page=1",
+    "checked_on": "2026-12-08"
+  }
+]

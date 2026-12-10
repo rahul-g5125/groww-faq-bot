@@ -1,0 +1,8 @@
+# Loopback endpoint for the host-side ingestion CLI.
+services:
+  app:
+    volumes:
+      - ./.runtime/e5:/srv/.runtime/e5:ro
+  chroma:
+    ports:
+      - "127.0.0.1:18000:8000"

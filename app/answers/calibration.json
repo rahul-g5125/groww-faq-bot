@@ -1,0 +1,48 @@
+{
+  "collection": "facts-stage-7dc66f0ad4c846c0b4eb3ee4ab583f52",
+  "threshold": 0.3696,
+  "cases": [
+    {
+      "language": "en",
+      "query": "ICICI Prudential Nifty 50 Index Fund Direct Plan total expense ratio in March 2026",
+      "block": "b009",
+      "positive": true,
+      "distance": 0.20082238562877264
+    },
+    {
+      "language": "hi",
+      "query": "निफ्टी 50 इंडेक्स फंड डायरेक्ट प्लान मार्च 2026 का कुल व्यय अनुपात",
+      "block": "b009",
+      "positive": true,
+      "distance": 0.29248653233860245
+    },
+    {
+      "language": "en",
+      "query": "ICICI Prudential Liquid Fund scheme risk level September 2025",
+      "block": "b003",
+      "positive": true,
+      "distance": 0.20470801643662878
+    },
+    {
+      "language": "hi",
+      "query": "लिक्विड फंड सितंबर 2025 जोखिम स्तर",
+      "block": "b003",
+      "positive": true,
+      "distance": 0.2265101849911483
+    },
+    {
+      "language": "en",
+      "query": "How can I download a capital gains statement?",
+      "block": "b009",
+      "positive": false,
+      "distance": 0.4717536058601113
+    },
+    {
+      "language": "hi",
+      "query": "कैपिटल गेन स्टेटमेंट कैसे मिलेगा?",
+      "block": "b003",
+      "positive": false,
+      "distance": 0.44665225376633033
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "observed_on": "2026-12-07",
+  "identity_source": "https://portal.amfiindia.com/spages/NAVAll.txt",
+  "schemes": [
+    {
+      "id": "icici_elss",
+      "category": "Equity · ELSS",
+      "aliases": [
+        {
+          "name": "ICICI Prudential ELSS - Tax Saver Fund",
+          "source": "https://portal.amfiindia.com/spages/NAVAll.txt"
+        },
+        {
+          "name": "ICICI Prudential Long Term Equity Fund (Tax Saving)",
+          "source": "https://www.icicipruamc.com/blob/sebi-repo/Advertisements/2025/July/Filing%20Date%2022-07-2025/Release%20date%2021-07-2025/Advertisements/Annexure%2011%20-%20Presentation%20on%20various%20schemes.pdf#page=42"
+        }
+      ],
+      "official_name": "ICICI Prudential ELSS – Tax Saver Fund",
+      "name_effective_on": "2026-08-26",
+      "name_source": "https://www.icicipruamc.com/blob/sebi-repo/Advertisements/2026/October/Filing%20date%2009-10-2026/Release%20date%2006-10-2026/Advertisements/Annexure%206%20-%20Big%20Factsheet.pdf#page=22",
+      "scope_name": "ICICI Prudential ELSS Tax Saver Fund",
+      "name": "ICICI Prudential ELSS – Tax Saver Fund",
+      "variants": [
+        {
+          "amfi_code": "100353",
+          "plan": "Regular Plan",
+          "option": "IDCW",
+          "isin_growth_or_payout": "INF109K01FN1",
+          "isin_reinvestment": "INF109K01472"
+        },
+        {
+          "amfi_code": "100354",
+          "plan": "Regular Plan",
+          "option": "Growth",
+          "isin_growth_or_payout": "INF109K01464",
+          "isin_reinvestment": null
+        },
+        {
+          "amfi_code": "120592",
+          "plan": "Direct Plan",
+          "option": "Growth",
+          "isin_growth_or_payout": "INF109K01Y31",
+          "isin_reinvestment": null
+        },
+        {
+          "amfi_code": "120593",
+          "plan": "Direct Plan",
+          "option": "IDCW",
+          "isin_growth_or_payout": "INF109K01Y15",
+          "isin_reinvestment": "INF109K01Y23"
+        }
+      ],
+      "disclosure_observations": [
+        {
+          "scheme": "ICICI Prudential ELSS Tax Saver Fund",
+          "field": "elss_lock_in",
+          "value": "3 years",
+          "as_of": "2025-07",
+          "source": "https://www.icicipruamc.com/blob/sebi-repo/Advertisements/2025/July/Filing%20Date%2022-07-2025/Release%20date%2021-07-2025/Advertisements/Annexure%2011%20-%20Presentation%20on%20various%20schemes.pdf#page=42",
+          "checked_on": "2026-12-08"
+        }
+      ],
+      "sources_by_use": {
+        "consolidated_route_only": [
+          "https://www.hdfcfund.com/services/additional-info/request-statement"
+        ],
+        "dated_row_discovery": [
+          "https://www.amfiindia.com/ter-of-mf-schemes"
+        ],
+        "disclosure_discovery": [
+          "https://digitalfactsheet.icicipruamc.com/fact/icici-prudential-elss-tax-saver-fund.php",
+          "https://www.icicipruamc.com/downloads"
+        ],
+        "education_only": [
+          "https://investor.sebi.gov.in/understanding_mf.html",
+          "https://investor.sebi.gov.in/secure_ur_inv_account.html"
+        ],
+        "identity_only": [
+          "https://portal.amfiindia.com/spages/NAVAll.txt"
+        ],
+        "listing_context": [
+          "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+          "https://groww.in/mutual-funds/amc/icici-prudential-mutual-funds"
+        ],
+        "require_textual_evidence": [
+          "https://digitalfactsheet.icicipruamc.com/fact/pdf/icici-prudential-elss-tax-saver-fund.pdf"
+        ],
+        "scheme_evidence_candidate": [
+          "https://www.icicipruamc.com/blob/sebi-repo/Advertisements/2025/July/Filing%20Date%2022-07-2025/Release%20date%2021-07-2025/Advertisements/Annexure%2011%20-%20Presentation%20on%20various%20schemes.pdf",
+          "https://www.icicipruamc.com/blob/sebi-repo/Advertisements/2026/October/Filing%20date%2009-10-2026/Release%20date%2006-10-2026/Advertisements/Annexure%206%20-%20Big%20Factsheet.pdf"
+        ]
+      },
+      "source_issues": [
+        {
+          "url": "https://www.icicipruamc.com/downloads",
+          "status": "javascript_shell"
+        },
+        {
+          "url": "https://digitalfactsheet.icicipruamc.com/fact/pdf/icici-prudential-elss-tax-saver-fund.pdf",
+          "status": "opened_no_readable_text"
+        }
+      ],
+      "current_fields": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      }
+    },
+    {
+      "id": "icici_liquid",
+      "category": "Debt · Liquid",
+      "scope_name": "ICICI Prudential Liquid Fund",
+      "name": "ICICI Prudential Liquid Fund",
+      "variants": [
+        {
+          "amfi_code": "103340",
+          "plan": "Regular Plan",
+          "option": "Growth",
+          "isin_growth_or_payout": "INF109K01VQ1",
+          "isin_reinvestment": null
+        },
+        {
+          "amfi_code": "103342",
+          "plan": "Regular Plan",
+          "option": "Weekly IDCW",
+          "isin_growth_or_payout": "INF109K01VS7",
+          "isin_reinvestment": null
+        },
+        {
+          "amfi_code": "103343",
+          "plan": "Regular Plan",
+          "option": "Daily IDCW",
+          "isin_growth_or_payout": "INF109K01VP3",
+          "isin_reinvestment": null
+        },
+        {
+          "amfi_code": "115505",
+          "plan": "Regular Plan",
+          "option": "IDCW Others",
+          "isin_growth_or_payout": "INF109K01VU3",
+          "isin_reinvestment": "INF109K01VT5"
+        },
+        {
+          "amfi_code": "120188",
+          "plan": "Direct Plan",
+          "option": "Daily IDCW",
+          "isin_growth_or_payout": null,
+          "isin_reinvestment": "INF109K01Q15"
+        },
+        {
+          "amfi_code": "120190",
+          "plan": "Direct Plan",
+          "option": "Weekly IDCW",
+          "isin_growth_or_payout": "INF109K01Q98",
+          "isin_reinvestment": null
+        },
+        {
+          "amfi_code": "120191",
+          "plan": "Direct Plan",
+          "option": "IDCW",
+          "isin_growth_or_payout": "INF109K01Q31",
+          "isin_reinvestment": "INF109K01Q23"
+        },
+        {
+          "amfi_code": "120197",
+          "plan": "Direct Plan",
+          "option": "Growth",
+          "isin_growth_or_payout": "INF109K01Q49",
+          "isin_reinvestment": null
+        }
+      ],
+      "disclosure_observations": [
+        {
+          "scheme": "ICICI Prudential Liquid Fund",
+          "field": "scheme_riskometer",
+          "value": "Low to moderate",
+          "as_of": "2025-09-30",
+          "source": "https://www.icicipruamc.com/blob/downloads/Key%20Information%20Memorandum%28KIM%29/ICICI%20Prudential%20Liquid%20Fund%20New.pdf#page=1",
+          "checked_on": "2026-12-08"
+        }
+      ],
+      "sources_by_use": {
+        "consolidated_route_only": [
+          "https://www.hdfcfund.com/services/additional-info/request-statement"
+        ],
+        "dated_row_discovery": [
+          "https://www.amfiindia.com/ter-of-mf-schemes"
+        ],
+        "disclosure_discovery": [
+          "https://digitalfactsheet.icicipruamc.com/fact/icici-prudential-liquid-fund.php",
+          "https://www.icicipruamc.com/downloads"
+        ],
+        "education_only": [
+          "https://investor.sebi.gov.in/understanding_mf.html",
+          "https://investor.sebi.gov.in/secure_ur_inv_account.html"
+        ],
+        "identity_only": [
+          "https://portal.amfiindia.com/spages/NAVAll.txt"
+        ],
+        "listing_context": [
+          "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+          "https://groww.in/mutual-funds/amc/icici-prudential-mutual-funds"
+        ],
+        "scheme_evidence_candidate": [
+          "https://www.icicipruamc.com/blob/downloads/Key%20Information%20Memorandum%28KIM%29/ICICI%20Prudential%20Liquid%20Fund%20New.pdf"
+        ]
+      },
+      "source_issues": [
+        {
+          "url": "https://www.icicipruamc.com/downloads",
+          "status": "javascript_shell"
+        }
+      ],
+      "current_fields": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      }
+    },
+    {
+      "id": "icici_balanced_advantage",
+      "category": "Hybrid · Balanced Advantage",
+      "scope_name": "ICICI Prudential Balanced Advantage Fund",
+      "name": "ICICI Prudential Balanced Advantage Fund",
+      "variants": [
+        {
+          "amfi_code": "104685",
+          "plan": "Regular Plan",
+          "option": "Growth",
+          "isin_growth_or_payout": "INF109K01BH2",
+          "isin_reinvestment": null
+        },
+        {
+          "amfi_code": "104686",
+          "plan": "Regular Plan",
+          "option": "IDCW",
+          "isin_growth_or_payout": "INF109K01EG8",
+          "isin_reinvestment": "INF109K01BG4"
+        },
+        {
+          "amfi_code": "120376",
+          "plan": "Direct Plan",
+          "option": "IDCW",
+          "isin_growth_or_payout": "INF109K010B4",
+          "isin_reinvestment": "INF109K011B2"
+        },
+        {
+          "amfi_code": "120377",
+          "plan": "Direct Plan",
+          "option": "Growth",
+          "isin_growth_or_payout": "INF109K012B0",
+          "isin_reinvestment": null
+        },
+        {
+          "amfi_code": "122168",
+          "plan": "Regular Plan",
+          "option": "Monthly IDCW",
+          "isin_growth_or_payout": "INF109K018W3",
+          "isin_reinvestment": "INF109K017W5"
+        },
+        {
+          "amfi_code": "122236",
+          "plan": "Direct Plan",
+          "option": "Monthly IDCW",
+          "isin_growth_or_payout": "INF109K016W7",
+          "isin_reinvestment": "INF109K015W9"
+        }
+      ],
+      "disclosure_observations": [
+        {
+          "scheme": "ICICI Prudential Balanced Advantage Fund",
+          "field": "primary_benchmark",
+          "value": "CRISIL Hybrid 50+50 Moderate Index",
+          "as_of": null,
+          "source": "https://portal.amfiindia.com/spages/SSD_2082.pdf#page=1",
+          "checked_on": "2026-12-08"
+        }
+      ],
+      "sources_by_use": {
+        "consolidated_route_only": [
+          "https://www.hdfcfund.com/services/additional-info/request-statement"
+        ],
+        "dated_row_discovery": [
+          "https://www.amfiindia.com/ter-of-mf-schemes"
+        ],
+        "disclosure_discovery": [
+          "https://digitalfactsheet.icicipruamc.com/fact/icici-prudential-balanced-advantage-fund.php",
+          "https://www.icicipruamc.com/downloads"
+        ],
+        "education_only": [
+          "https://investor.sebi.gov.in/understanding_mf.html",
+          "https://investor.sebi.gov.in/secure_ur_inv_account.html"
+        ],
+        "identity_only": [
+          "https://portal.amfiindia.com/spages/NAVAll.txt"
+        ],
+        "listing_context": [
+          "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+          "https://groww.in/mutual-funds/amc/icici-prudential-mutual-funds"
+        ],
+        "scheme_evidence_candidate": [
+          "https://portal.amfiindia.com/spages/SSD_2082.pdf"
+        ]
+      },
+      "source_issues": [
+        {
+          "url": "https://www.icicipruamc.com/downloads",
+          "status": "javascript_shell"
+        }
+      ],
+      "current_fields": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      }
+    },
+    {
+      "id": "icici_nifty_50_index",
+      "category": "Index fund · Nifty 50",
+      "scope_name": "ICICI Prudential Nifty 50 Index Fund",
+      "name": "ICICI Prudential Nifty 50 Index Fund",
+      "variants": [
+        {
+          "amfi_code": "101349",
+          "plan": "Regular Plan",
+          "option": "Cumulative",
+          "isin_growth_or_payout": "INF109K01PI0",
+          "isin_reinvestment": null
+        },
+        {
+          "amfi_code": "120620",
+          "plan": "Direct Plan",
+          "option": "Cumulative",
+          "isin_growth_or_payout": "INF109K012M7",
+          "isin_reinvestment": null
+        },
+        {
+          "amfi_code": "135390",
+          "plan": "Regular Plan",
+          "option": "IDCW",
+          "isin_growth_or_payout": "INF109KB1NN7",
+          "isin_reinvestment": "INF109KB1NO5"
+        },
+        {
+          "amfi_code": "135391",
+          "plan": "Direct Plan",
+          "option": "IDCW",
+          "isin_growth_or_payout": "INF109KB1NL1",
+          "isin_reinvestment": "INF109KB1NM9"
+        }
+      ],
+      "disclosure_observations": [],
+      "sources_by_use": {
+        "consolidated_route_only": [
+          "https://www.hdfcfund.com/services/additional-info/request-statement"
+        ],
+        "dated_row_discovery": [
+          "https://www.amfiindia.com/ter-of-mf-schemes"
+        ],
+        "disclosure_discovery": [
+          "https://digitalfactsheet.icicipruamc.com/passive/icici-prudential-nifty-50-index-fund.php",
+          "https://www.icicipruamc.com/downloads"
+        ],
+        "education_only": [
+          "https://investor.sebi.gov.in/understanding_mf.html",
+          "https://investor.sebi.gov.in/secure_ur_inv_account.html"
+        ],
+        "identity_only": [
+          "https://portal.amfiindia.com/spages/NAVAll.txt"
+        ],
+        "listing_context": [
+          "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+          "https://groww.in/mutual-funds/amc/icici-prudential-mutual-funds"
+        ],
+        "require_textual_evidence": [
+          "https://digitalfactsheet.icicipruamc.com/passive/pdf/icici-prudential-nifty-50-index-fund.pdf"
+        ],
+        "scheme_evidence_candidate": [
+          "https://digitalfactsheet.icicipruamc.com/passive/pdf/passive-fund-factsheet-march-2026.pdf"
+        ]
+      },
+      "source_issues": [
+        {
+          "url": "https://www.icicipruamc.com/downloads",
+          "status": "javascript_shell"
+        },
+        {
+          "url": "https://digitalfactsheet.icicipruamc.com/passive/pdf/icici-prudential-nifty-50-index-fund.pdf",
+          "status": "opened_no_readable_text"
+        }
+      ],
+      "current_fields": {
+        "ter": {
+          "status": "unverified",
+          "reason": "A dated total expense ratio for this plan and the applicable publication period is required."
+        },
+        "exit_load": {
+          "status": "unverified",
+          "reason": "The operative redemption schedule and effective addenda require verification."
+        },
+        "minimum_sip": {
+          "status": "unverified",
+          "reason": "Amount, purchase route, frequency and instalment conditions require verification."
+        },
+        "elss_lock_in": {
+          "status": "unverified",
+          "reason": "Current applicability and operative scheme terms require verification."
+        },
+        "scheme_riskometer": {
+          "status": "unverified",
+          "reason": "A current scheme risk label and its reporting period are required."
+        },
+        "primary_benchmark": {
+          "status": "unverified",
+          "reason": "The latest applicable benchmark disclosure or notice requires verification."
+        }
+      }
+    }
+  ],
+  "verification_gaps": [
+    "Dated plan-specific TER rows for all four schemes",
+    "Operative terms and applicable addenda for each scheme",
+    "Current dated field disclosures for ELSS and Nifty 50 Index Fund. Historical textual references are registered.",
+    "Applicable ICICI account, realised-gains and ELSS tax statement instructions"
+  ]
+}

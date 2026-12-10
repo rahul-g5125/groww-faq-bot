@@ -1,0 +1,401 @@
+{
+  "checked_on": "2026-12-08",
+  "method": "Opened each URL with the web reader. Readability reflects the representation returned, which may be cached. Field currency and production crawler access require separate verification. The identity-only AMFI export was fetched directly.",
+  "scheme_allowlist": [
+    "ICICI Prudential ELSS Tax Saver Fund",
+    "ICICI Prudential Liquid Fund",
+    "ICICI Prudential Balanced Advantage Fund",
+    "ICICI Prudential Nifty 50 Index Fund"
+  ],
+  "scope_rule": "Use shared pages only for the four listed schemes. The four canonical Groww listings supply dated Direct Growth observations. The AMC directory is discovery context. Use other AMCs only for explicitly shared service routes.",
+  "sources": [
+    {
+      "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+      "schemes": [
+        "ICICI Prudential ELSS Tax Saver Fund"
+      ],
+      "role": "Groww listing",
+      "indexed_as": "direct_growth_listing_fields",
+      "status": "readable",
+      "reader_lines": 563,
+      "ingestion_use": "listing_context"
+    },
+    {
+      "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth?utm_source=chatgpt.com",
+      "schemes": [
+        "ICICI Prudential ELSS Tax Saver Fund"
+      ],
+      "role": "Groww tracking variant",
+      "status": "readable",
+      "reader_lines": 564,
+      "canonical_url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+      "ingestion_use": "skip_duplicate"
+    },
+    {
+      "url": "https://digitalfactsheet.icicipruamc.com/fact/icici-prudential-elss-tax-saver-fund.php",
+      "schemes": [
+        "ICICI Prudential ELSS Tax Saver Fund"
+      ],
+      "role": "AMC factsheet",
+      "status": "readable",
+      "reader_lines": 74,
+      "note": "Monthly landing page. Verify scheme fields in dated disclosure text before indexing.",
+      "ingestion_use": "disclosure_discovery",
+      "reviewed_reference": {
+        "field": "elss_lock_in",
+        "period": "2026-07-31",
+        "reviewed_on": "2026-12-09",
+        "en": "The July 2026 ICICI Prudential factsheet gives a statutory lock-in of 3 years for the ELSS Tax Saver Fund.",
+        "hi": "जुलाई 2026 की ICICI Prudential फ़ैक्टशीट के अनुसार ELSS Tax Saver Fund की वैधानिक लॉक-इन अवधि 3 वर्ष है।"
+      }
+    },
+    {
+      "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+      "schemes": [
+        "ICICI Prudential Liquid Fund"
+      ],
+      "role": "Groww listing",
+      "indexed_as": "direct_growth_listing_fields",
+      "status": "readable",
+      "reader_lines": 660,
+      "ingestion_use": "listing_context"
+    },
+    {
+      "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth?utm_source=chatgpt.com",
+      "schemes": [
+        "ICICI Prudential Liquid Fund"
+      ],
+      "role": "Groww tracking variant",
+      "status": "readable",
+      "reader_lines": 661,
+      "canonical_url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+      "ingestion_use": "skip_duplicate"
+    },
+    {
+      "url": "https://digitalfactsheet.icicipruamc.com/fact/icici-prudential-liquid-fund.php",
+      "schemes": [
+        "ICICI Prudential Liquid Fund"
+      ],
+      "role": "AMC factsheet",
+      "status": "readable",
+      "reader_lines": 75,
+      "note": "Monthly landing page. Verify scheme fields in dated disclosure text before indexing.",
+      "ingestion_use": "disclosure_discovery"
+    },
+    {
+      "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+      "schemes": [
+        "ICICI Prudential Balanced Advantage Fund"
+      ],
+      "role": "Groww listing",
+      "indexed_as": "direct_growth_listing_fields",
+      "status": "readable",
+      "reader_lines": 850,
+      "ingestion_use": "listing_context"
+    },
+    {
+      "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth?utm_source=chatgpt.com",
+      "schemes": [
+        "ICICI Prudential Balanced Advantage Fund"
+      ],
+      "role": "Groww tracking variant",
+      "status": "readable",
+      "reader_lines": 851,
+      "canonical_url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+      "ingestion_use": "skip_duplicate"
+    },
+    {
+      "url": "https://digitalfactsheet.icicipruamc.com/fact/icici-prudential-balanced-advantage-fund.php",
+      "schemes": [
+        "ICICI Prudential Balanced Advantage Fund"
+      ],
+      "role": "AMC factsheet",
+      "status": "readable",
+      "reader_lines": 74,
+      "note": "Monthly landing page. Verify scheme fields in dated disclosure text before indexing.",
+      "ingestion_use": "disclosure_discovery"
+    },
+    {
+      "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+      "schemes": [
+        "ICICI Prudential Nifty 50 Index Fund"
+      ],
+      "role": "Groww listing",
+      "indexed_as": "direct_growth_listing_fields",
+      "status": "readable",
+      "reader_lines": 623,
+      "ingestion_use": "listing_context"
+    },
+    {
+      "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth?utm_source=chatgpt.com",
+      "schemes": [
+        "ICICI Prudential Nifty 50 Index Fund"
+      ],
+      "role": "Groww tracking variant",
+      "status": "readable",
+      "reader_lines": 624,
+      "canonical_url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+      "ingestion_use": "skip_duplicate"
+    },
+    {
+      "url": "https://digitalfactsheet.icicipruamc.com/passive/icici-prudential-nifty-50-index-fund.php",
+      "schemes": [
+        "ICICI Prudential Nifty 50 Index Fund"
+      ],
+      "role": "AMC factsheet",
+      "status": "readable",
+      "reader_lines": 95,
+      "note": "Monthly landing page. Verify scheme fields in dated disclosure text before indexing.",
+      "ingestion_use": "disclosure_discovery"
+    },
+    {
+      "url": "https://groww.in/mutual-funds/amc/icici-prudential-mutual-funds",
+      "schemes": [
+        "ICICI Prudential ELSS Tax Saver Fund",
+        "ICICI Prudential Liquid Fund",
+        "ICICI Prudential Balanced Advantage Fund",
+        "ICICI Prudential Nifty 50 Index Fund"
+      ],
+      "role": "Groww discovery",
+      "status": "readable",
+      "reader_lines": 452,
+      "ingestion_use": "listing_context"
+    },
+    {
+      "url": "https://www.icicipruamc.com/downloads",
+      "schemes": [
+        "ICICI Prudential ELSS Tax Saver Fund",
+        "ICICI Prudential Liquid Fund",
+        "ICICI Prudential Balanced Advantage Fund",
+        "ICICI Prudential Nifty 50 Index Fund"
+      ],
+      "role": "AMC KIM/SID discovery",
+      "status": "javascript_shell",
+      "reader_lines": 1,
+      "ingestion_use": "disclosure_discovery"
+    },
+    {
+      "url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "schemes": [
+        "ICICI Prudential ELSS Tax Saver Fund",
+        "ICICI Prudential Liquid Fund",
+        "ICICI Prudential Balanced Advantage Fund",
+        "ICICI Prudential Nifty 50 Index Fund"
+      ],
+      "role": "AMFI TER lookup",
+      "status": "readable",
+      "reader_lines": 119,
+      "note": "Filter form. Retrieve and verify a dated plan-level row before citing TER.",
+      "ingestion_use": "dated_row_discovery"
+    },
+    {
+      "url": "https://www.hdfcfund.com/services/additional-info/request-statement",
+      "schemes": [
+        "ICICI Prudential ELSS Tax Saver Fund",
+        "ICICI Prudential Liquid Fund",
+        "ICICI Prudential Balanced Advantage Fund",
+        "ICICI Prudential Nifty 50 Index Fund"
+      ],
+      "role": "Consolidated statement guide",
+      "status": "readable",
+      "reader_lines": 364,
+      "note": "Consolidated realised-gains route only. HDFC-specific account procedures are out of scope.",
+      "ingestion_use": "consolidated_route_only"
+    },
+    {
+      "url": "https://investor.sebi.gov.in/understanding_mf.html",
+      "schemes": [
+        "ICICI Prudential ELSS Tax Saver Fund",
+        "ICICI Prudential Liquid Fund",
+        "ICICI Prudential Balanced Advantage Fund",
+        "ICICI Prudential Nifty 50 Index Fund"
+      ],
+      "role": "SEBI education",
+      "status": "readable",
+      "reader_lines": 35,
+      "ingestion_use": "education_only"
+    },
+    {
+      "url": "https://digitalfactsheet.icicipruamc.com/fact/pdf/icici-prudential-elss-tax-saver-fund.pdf",
+      "schemes": [
+        "ICICI Prudential ELSS Tax Saver Fund"
+      ],
+      "role": "Scheme factsheet PDF",
+      "status": "opened_no_readable_text",
+      "reader_lines": 0,
+      "ingestion_use": "require_textual_evidence"
+    },
+    {
+      "url": "https://www.icicipruamc.com/blob/downloads/Key%20Information%20Memorandum%28KIM%29/ICICI%20Prudential%20Liquid%20Fund%20New.pdf",
+      "schemes": [
+        "ICICI Prudential Liquid Fund"
+      ],
+      "role": "Key Information Memorandum",
+      "status": "readable",
+      "reader_lines": 3382,
+      "ingestion_use": "scheme_evidence_candidate",
+      "reviewed_reference": {
+        "field": "exit_load",
+        "period": "2025-10-24",
+        "page": 4,
+        "reviewed_on": "2026-12-09",
+        "en": "The October 2025 Liquid Fund memorandum lists exit loads as a share of redemption proceeds, counting from allotment: day 1 0.0070%, day 2 0.0065%, day 3 0.0060%, day 4 0.0055%, day 5 0.0050%, day 6 0.0045%, and zero from day 7. It exempts compulsory redemption or switching of excess holdings above the 25% limit. Later changes have not been verified.",
+        "hi": "अक्टूबर 2025 के Liquid Fund दस्तावेज़ के अनुसार आवंटन से गिनने पर मोचन राशि पर एग्ज़िट लोड पहले दिन 0.0070%, दूसरे दिन 0.0065%, तीसरे दिन 0.0060%, चौथे दिन 0.0055%, पाँचवें दिन 0.0050%, छठे दिन 0.0045% और सातवें दिन से शून्य था। 25% सीमा से अधिक होल्डिंग के अनिवार्य मोचन या स्विच पर छूट थी। बाद के बदलावों की पुष्टि नहीं हुई है।"
+      }
+    },
+    {
+      "url": "https://portal.amfiindia.com/spages/SSD_2082.pdf",
+      "schemes": [
+        "ICICI Prudential Balanced Advantage Fund"
+      ],
+      "role": "AMFI scheme summary",
+      "status": "readable",
+      "reader_lines": 115,
+      "ingestion_use": "scheme_evidence_candidate"
+    },
+    {
+      "url": "https://digitalfactsheet.icicipruamc.com/passive/pdf/icici-prudential-nifty-50-index-fund.pdf",
+      "schemes": [
+        "ICICI Prudential Nifty 50 Index Fund"
+      ],
+      "role": "Scheme factsheet PDF",
+      "status": "opened_no_readable_text",
+      "reader_lines": 0,
+      "ingestion_use": "require_textual_evidence"
+    },
+    {
+      "url": "https://portal.amfiindia.com/spages/NAVAll.txt",
+      "schemes": [
+        "ICICI Prudential ELSS Tax Saver Fund",
+        "ICICI Prudential Liquid Fund",
+        "ICICI Prudential Balanced Advantage Fund",
+        "ICICI Prudential Nifty 50 Index Fund"
+      ],
+      "role": "AMFI scheme identifiers",
+      "status": "readable",
+      "ingestion_use": "identity_only",
+      "note": "Extract exact identity, variant, identifier and observation date columns only.",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "url": "https://www.icicipruamc.com/blob/sebi-repo/Advertisements/2025/July/Filing%20Date%2022-07-2025/Release%20date%2021-07-2025/Advertisements/Annexure%2011%20-%20Presentation%20on%20various%20schemes.pdf",
+      "schemes": [
+        "ICICI Prudential ELSS Tax Saver Fund"
+      ],
+      "role": "AMC July 2025 scheme presentation",
+      "status": "readable",
+      "ingestion_use": "scheme_evidence_candidate",
+      "note": "ELSS identity history and statutory lock-in on page 42.",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "url": "https://digitalfactsheet.icicipruamc.com/passive/pdf/passive-fund-factsheet-march-2026.pdf",
+      "schemes": [
+        "ICICI Prudential Nifty 50 Index Fund"
+      ],
+      "role": "AMC March 2026 passive factsheet",
+      "status": "readable",
+      "ingestion_use": "scheme_evidence_candidate",
+      "note": "Nifty 50 Index Fund sections only. Exclude performance tables.",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "url": "https://www.icicipruamc.com/blob/sebi-repo/Advertisements/2026/October/Filing%20date%2009-10-2026/Release%20date%2006-10-2026/Advertisements/Annexure%206%20-%20Big%20Factsheet.pdf",
+      "schemes": [
+        "ICICI Prudential ELSS Tax Saver Fund"
+      ],
+      "role": "September 2026 AMC factsheet",
+      "status": "readable",
+      "ingestion_use": "scheme_evidence_candidate",
+      "note": "Page 22, note 9 records the ELSS name change.",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "url": "https://investor.sebi.gov.in/secure_ur_inv_account.html",
+      "schemes": [
+        "ICICI Prudential ELSS Tax Saver Fund",
+        "ICICI Prudential Liquid Fund",
+        "ICICI Prudential Balanced Advantage Fund",
+        "ICICI Prudential Nifty 50 Index Fund"
+      ],
+      "role": "SEBI account safety",
+      "status": "readable",
+      "checked_on": "2026-12-08",
+      "ingestion_use": "education_only"
+    },
+    {
+      "url": "https://www.camsonline.com/Investors/Statements/Capital-Gain%26Capital-Loss-statement",
+      "schemes": [
+        "ICICI Prudential ELSS Tax Saver Fund",
+        "ICICI Prudential Liquid Fund",
+        "ICICI Prudential Balanced Advantage Fund",
+        "ICICI Prudential Nifty 50 Index Fund"
+      ],
+      "role": "CAMS Capital Gain / Loss Statement",
+      "ingestion_use": "consolidated_route_only",
+      "status": "readable",
+      "checked_on": "2026-12-09",
+      "reviewed_reference": {
+        "field": "statement",
+        "document_type": "realised_capital_gains",
+        "reviewed_on": "2026-12-09",
+        "en": "Open the CAMS Capital Gain / Loss Statement form, choose the financial year and mutual fund, and submit the request on CAMS. CAMS emails the encrypted statement to the address registered in your folio.",
+        "hi": "CAMS के Capital Gain / Loss Statement फ़ॉर्म में वित्त वर्ष और म्यूचुअल फ़ंड चुनें और अनुरोध वहीं जमा करें। CAMS एन्क्रिप्टेड स्टेटमेंट आपके फ़ोलियो में पंजीकृत ईमेल पते पर भेजता है।"
+      }
+    },
+    {
+      "url": "https://digitalfactsheet.icicipruamc.com/fact/pdf/fund-factsheet-for-may-2026.pdf",
+      "schemes": [
+        "ICICI Prudential ELSS Tax Saver Fund"
+      ],
+      "role": "AMC May 2026 factsheet",
+      "status": "readable",
+      "ingestion_use": "scheme_evidence_candidate",
+      "reviewed_reference": {
+        "field": "elss_lock_in",
+        "period": "2026-05",
+        "page": 22,
+        "reviewed_on": "2026-12-10",
+        "en": "The May 2026 factsheet gives a statutory lock-in of 3 years for the ELSS Tax Saver Fund.",
+        "hi": "मई 2026 की फ़ैक्टशीट के अनुसार ELSS Tax Saver Fund की लॉक-इन अवधि 3 साल थी।"
+      }
+    }
+  ],
+  "verification_gaps": [
+    "Dated plan-specific TER rows for all four schemes",
+    "Operative terms and applicable addenda for each scheme",
+    "Current dated field disclosures for ELSS and Nifty 50 Index Fund. Historical textual references are registered.",
+    "Applicable ICICI account, realised-gains and ELSS tax statement instructions"
+  ],
+  "identities": {
+    "ICICI Prudential ELSS Tax Saver Fund": {
+      "id": "icici_elss",
+      "category": "Equity · ELSS",
+      "aliases": [
+        {
+          "name": "ICICI Prudential ELSS - Tax Saver Fund",
+          "source": "https://portal.amfiindia.com/spages/NAVAll.txt"
+        },
+        {
+          "name": "ICICI Prudential Long Term Equity Fund (Tax Saving)",
+          "source": "https://www.icicipruamc.com/blob/sebi-repo/Advertisements/2025/July/Filing%20Date%2022-07-2025/Release%20date%2021-07-2025/Advertisements/Annexure%2011%20-%20Presentation%20on%20various%20schemes.pdf#page=42"
+        }
+      ],
+      "official_name": "ICICI Prudential ELSS – Tax Saver Fund",
+      "name_effective_on": "2026-08-26",
+      "name_source": "https://www.icicipruamc.com/blob/sebi-repo/Advertisements/2026/October/Filing%20date%2009-10-2026/Release%20date%2006-10-2026/Advertisements/Annexure%206%20-%20Big%20Factsheet.pdf#page=22"
+    },
+    "ICICI Prudential Liquid Fund": {
+      "id": "icici_liquid",
+      "category": "Debt · Liquid"
+    },
+    "ICICI Prudential Balanced Advantage Fund": {
+      "id": "icici_balanced_advantage",
+      "category": "Hybrid · Balanced Advantage"
+    },
+    "ICICI Prudential Nifty 50 Index Fund": {
+      "id": "icici_nifty_50_index",
+      "category": "Index fund · Nifty 50"
+    }
+  }
+}

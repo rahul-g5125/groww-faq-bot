@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+.runtime/
+__pycache__/
+web/node_modules/
+web/dist/
+.vercel/
+node_modules/
+.DS_Store
+*.pyc
+*.log
+coverage/

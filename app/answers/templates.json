@@ -1,0 +1,54 @@
+{
+  "b001": {
+    "url": "https://portal.amfiindia.com/spages/SSD_2082.pdf",
+    "scheme": "icici_balanced_advantage",
+    "field": "exit_load",
+    "sha256": "b8628e63aba9f5884779848fdeaf0cbf2b96f492955f323b0a37b061ee8b6858",
+    "en": "The exit load follows a tiered schedule. See the cited schedule for the applicable holding period and exceptions.",
+    "hi": "एग्ज़िट लोड की कई दरें हैं। लागू अवधि और अपवाद उद्धृत तालिका में देखें।"
+  },
+  "b002": {
+    "url": "https://portal.amfiindia.com/spages/SSD_2082.pdf",
+    "scheme": "icici_balanced_advantage",
+    "field": "primary_benchmark",
+    "sha256": "0303f3171f13325e3f8bc0d1386552a09d6090a01f2bb5fc423b69dc53f9fe8c",
+    "en": "The disclosed primary benchmark was CRISIL Hybrid 50+50 Moderate Index.",
+    "hi": "प्रकाशित प्राथमिक बेंचमार्क CRISIL Hybrid 50+50 Moderate Index था।"
+  },
+  "b003": {
+    "url": "https://www.icicipruamc.com/blob/downloads/Key%20Information%20Memorandum%28KIM%29/ICICI%20Prudential%20Liquid%20Fund%20New.pdf",
+    "scheme": "icici_liquid",
+    "field": "scheme_riskometer",
+    "reporting_period": "2025-09-30",
+    "sha256": "5a9cb347cb081e7e592433a0dcc25b7803d28f6085a69b1dafe7510b7ccafa17",
+    "en": "The scheme’s reported risk level was low to moderate.",
+    "hi": "योजना का प्रकाशित जोखिम स्तर निम्न से मध्यम था।"
+  },
+  "b010": {
+    "url": "https://www.icicipruamc.com/blob/downloads/Key%20Information%20Memorandum%28KIM%29/ICICI%20Prudential%20Liquid%20Fund%20New.pdf",
+    "scheme": "icici_liquid",
+    "field": "exit_load",
+    "sha256": "f4f814cc22628c8ab7a5229ab276f6d5a8849f84ab1691fc621c3623e7be2dbd",
+    "en": "The exit load follows a tiered schedule. See the cited schedule for the applicable holding period and exceptions.",
+    "hi": "एग्ज़िट लोड की कई दरें हैं। लागू अवधि और अपवाद उद्धृत तालिका में देखें।"
+  },
+  "b005": {
+    "url": "https://digitalfactsheet.icicipruamc.com/passive/pdf/passive-fund-factsheet-march-2026.pdf",
+    "scheme": "icici_nifty_50_index",
+    "field": "scheme_riskometer",
+    "reporting_period": "2026-03",
+    "sha256": "6c48cd36d0be8a349c02dae29a9e963a047ccd2b16c64272338f001bb9606e8e",
+    "en": "The scheme’s reported risk level was very high.",
+    "hi": "योजना का प्रकाशित जोखिम स्तर बहुत अधिक था।"
+  },
+  "b009": {
+    "url": "https://digitalfactsheet.icicipruamc.com/passive/pdf/passive-fund-factsheet-march-2026.pdf",
+    "scheme": "icici_nifty_50_index",
+    "field": "ter",
+    "plan": "Direct Plan",
+    "reporting_period": "2026-03",
+    "sha256": "3cde1e970c60014e774eaf174a530079602d1df2a11b3ccb31b2e5f99b78f23e",
+    "en": "On the last business day of the reporting month, the Direct Plan’s total expense ratio was 0.20% per annum.",
+    "hi": "रिपोर्टिंग महीने के अंतिम कारोबारी दिन डायरेक्ट प्लान का कुल व्यय अनुपात 0.20% प्रति वर्ष था।"
+  }
+}

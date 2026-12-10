@@ -1,0 +1,8 @@
+{
+  "name": "mutual-fund-facts-web",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "tsc --noEmit && vite build" },
+  "dependencies": { "react": "19.2.1", "react-dom": "19.2.1" },
+  "devDependencies": { "@types/react": "19.2.2", "@types/react-dom": "19.2.2", "typescript": "5.9.3", "vite": "6.4.1" }
+}

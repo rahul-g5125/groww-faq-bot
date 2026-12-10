@@ -1,0 +1,688 @@
+[
+  {
+    "fields": {
+      "scheme_id": "icici_elss",
+      "intent": "nav",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "₹1,092.64",
+      "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+      "period": "2026-12-09",
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_elss",
+      "intent": "aum",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "₹14,853.41 crore",
+      "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_elss",
+      "intent": "minimum_sip",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "₹500",
+      "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_elss",
+      "intent": "minimum_lumpsum",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "₹500",
+      "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_elss",
+      "intent": "category",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "Equity / ELSS",
+      "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_elss",
+      "intent": "primary_benchmark",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "NIFTY 500 Total Return Index",
+      "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_elss",
+      "intent": "exit_load",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "Nil",
+      "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_elss",
+      "intent": "launch_date",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "01-Jan-2013",
+      "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_elss",
+      "intent": "fund_managers",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "Mittul Kalawadia, Sharmila D'Silva, Priyanka Khandelwal",
+      "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_elss",
+      "intent": "ter",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "1.20%",
+      "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+      "period": "2026-12-08",
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_elss",
+      "intent": "scheme_riskometer",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "Very High Risk",
+      "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_elss",
+      "intent": "elss_lock_in",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "3 years",
+      "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_elss",
+      "intent": "top_holdings",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "ICICI Bank Ltd (8.94%), HDFC Bank Ltd (8.12%), Axis Bank Ltd (5.85%), Reliance Industries Ltd (5.48%), Avenue Supermarts Ltd (5.01%)",
+      "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+      "period": "2026-11-30",
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_liquid",
+      "intent": "nav",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "₹426.5366",
+      "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+      "period": "2026-12-09",
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_liquid",
+      "intent": "aum",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "₹66,449.19 crore",
+      "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_liquid",
+      "intent": "minimum_sip",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "₹99",
+      "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_liquid",
+      "intent": "minimum_lumpsum",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "₹99",
+      "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_liquid",
+      "intent": "category",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "Debt / Liquid",
+      "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_liquid",
+      "intent": "primary_benchmark",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "CRISIL Liquid Debt A-I Index",
+      "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_liquid",
+      "intent": "exit_load",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "Exit load of 0.0070% if redeemed within 1 day, 0.0065% if redeemed within 2 days, 0.0060% if redeemed within 3 days, 0.0055% if redeemed within 4 days, 0.0050% if redeemed within 5 days, 0.0045% if redeemed within 6 days.",
+      "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_liquid",
+      "intent": "launch_date",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "01-Jan-2013",
+      "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_liquid",
+      "intent": "fund_managers",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "Sharmila D'Silva, Darshil Dedhia, Nikhil Kabra",
+      "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_liquid",
+      "intent": "ter",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "0.20%",
+      "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+      "period": "2026-12-08",
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_liquid",
+      "intent": "scheme_riskometer",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "Moderate Risk",
+      "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_liquid",
+      "intent": "top_holdings",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "Repo (11.74%), Reverse Repo (5.25%), 91 DAYS TBILL RED 10-12-2026 (5.15%), National Bank For Agriculture & Rural Development (11-Dec-2026) ** (3.00%), \"RELIANCE RETAIL VENTURES LIMITED 91D CP 26FEB27\" (2.59%)",
+      "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+      "period": "2026-11-30",
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_balanced_advantage",
+      "intent": "nav",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "₹92.3",
+      "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+      "period": "2026-12-09",
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_balanced_advantage",
+      "intent": "aum",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "₹71,892.46 crore",
+      "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_balanced_advantage",
+      "intent": "minimum_sip",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "₹100",
+      "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_balanced_advantage",
+      "intent": "minimum_lumpsum",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "₹500",
+      "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_balanced_advantage",
+      "intent": "category",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "Hybrid / Dynamic Asset Allocation",
+      "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_balanced_advantage",
+      "intent": "primary_benchmark",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "CRISIL Hybrid 50+50 Moderate Index",
+      "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_balanced_advantage",
+      "intent": "exit_load",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "Exit Load for units in excess of 30% of the investment,1% will be charged for redemption within 1 year.",
+      "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_balanced_advantage",
+      "intent": "launch_date",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "01-Jan-2013",
+      "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_balanced_advantage",
+      "intent": "fund_managers",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "Sharmila D'Silva, Rajat Chandak, Akhil Kakkar, Sri Sharma, Manish Banthia",
+      "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_balanced_advantage",
+      "intent": "ter",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "1.02%",
+      "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+      "period": "2026-12-08",
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_balanced_advantage",
+      "intent": "scheme_riskometer",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "Very High Risk",
+      "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_balanced_advantage",
+      "intent": "top_holdings",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "TVS Motor Company Ltd (6.59%), ICICI Bank Ltd (4.39%), Repo (3.81%), HDFC Bank Ltd (3.33%), Others IRS (3.13%)",
+      "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+      "period": "2026-10-31",
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_nifty_50_index",
+      "intent": "nav",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "₹274.9043",
+      "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+      "period": "2026-12-09",
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_nifty_50_index",
+      "intent": "aum",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "₹18,878.13 crore",
+      "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_nifty_50_index",
+      "intent": "minimum_sip",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "₹100",
+      "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_nifty_50_index",
+      "intent": "minimum_lumpsum",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "₹100",
+      "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_nifty_50_index",
+      "intent": "category",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "Equity / Large Cap",
+      "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_nifty_50_index",
+      "intent": "primary_benchmark",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "NIFTY 50 Total Return Index",
+      "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_nifty_50_index",
+      "intent": "exit_load",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "Nil",
+      "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_nifty_50_index",
+      "intent": "launch_date",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "01-Jan-2013",
+      "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_nifty_50_index",
+      "intent": "fund_managers",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "Nishit Patel, Ajay Kumar Solanki, Ashwini Jemin Bharucha, Venus Ahuja",
+      "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_nifty_50_index",
+      "intent": "ter",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "0.23%",
+      "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+      "period": "2026-12-08",
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_nifty_50_index",
+      "intent": "scheme_riskometer",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "Very High Risk",
+      "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_nifty_50_index",
+      "intent": "top_holdings",
+      "plan": "Direct Plan"
+    },
+    "expected": {
+      "value": "HDFC Bank Ltd (11.09%), ICICI Bank Ltd (9.99%), Reliance Industries Ltd (7.65%), Bharti Airtel Ltd (5.40%), Larsen & Toubro Ltd (4.07%)",
+      "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+      "period": "2026-11-30",
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "intent": "statement",
+      "document_type": "realised_capital_gains"
+    },
+    "expected": {
+      "value": "CAMS",
+      "url": "https://www.camsonline.com/Investors/Statements/Capital-Gain%26Capital-Loss-statement",
+      "period": null,
+      "status": "evidence_found"
+    }
+  },
+  {
+    "fields": {
+      "intent": "statement",
+      "document_type": "account"
+    },
+    "expected": {
+      "value": null,
+      "url": null,
+      "period": null,
+      "status": "insufficient_evidence"
+    }
+  },
+  {
+    "fields": {
+      "intent": "statement",
+      "document_type": "elss_tax"
+    },
+    "expected": {
+      "value": null,
+      "url": null,
+      "period": null,
+      "status": "insufficient_evidence"
+    }
+  },
+  {
+    "fields": {
+      "scheme_id": "icici_elss",
+      "intent": "elss_lock_in",
+      "reporting_period": "2026-05"
+    },
+    "expected": {
+      "value": "3",
+      "url": "https://digitalfactsheet.icicipruamc.com/fact/pdf/fund-factsheet-for-may-2026.pdf#page=22",
+      "period": "2026-05",
+      "status": "evidence_found"
+    }
+  }
+]

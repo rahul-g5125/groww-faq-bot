@@ -1,0 +1,3106 @@
+{
+  "date": "2026-12-10",
+  "pages": {
+    "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth": 200,
+    "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth": 200,
+    "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth": 200,
+    "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth": 200,
+    "https://www.camsonline.com/Investors/Statements/Capital-Gain%26Capital-Loss-statement": 500
+  },
+  "results": [
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_elss",
+        "intent": "nav",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹1,092.64",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": "2026-12-09",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — NAV per unit: ₹1,092.64 (as of 2026-12-09)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-12-09",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_elss",
+        "intent": "nav",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹1,092.64",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": "2026-12-09",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — प्रति यूनिट NAV: ₹1,092.64 (प्रकाशित तारीख 2026-12-09)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-12-09",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_elss",
+        "intent": "aum",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹14,853.41 crore",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — Fund size: ₹14,853.41 crore (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_elss",
+        "intent": "aum",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹14,853.41 crore",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — फ़ंड का आकार: ₹14,853.41 crore (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_elss",
+        "intent": "minimum_sip",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹500",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — Minimum SIP instalment: ₹500 (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_elss",
+        "intent": "minimum_sip",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹500",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — न्यूनतम SIP किस्त: ₹500 (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_elss",
+        "intent": "minimum_lumpsum",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹500",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — Minimum lump sum: ₹500 (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_elss",
+        "intent": "minimum_lumpsum",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹500",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — न्यूनतम एकमुश्त निवेश: ₹500 (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_elss",
+        "intent": "category",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Equity / ELSS",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — Category: Equity / ELSS (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_elss",
+        "intent": "category",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Equity / ELSS",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — श्रेणी: Equity / ELSS (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_elss",
+        "intent": "primary_benchmark",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "NIFTY 500 Total Return Index",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — Benchmark: NIFTY 500 Total Return Index (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_elss",
+        "intent": "primary_benchmark",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "NIFTY 500 Total Return Index",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — बेंचमार्क: NIFTY 500 Total Return Index (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_elss",
+        "intent": "exit_load",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Nil",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "en",
+        "sentences": [
+          "Groq could not confirm an answer from the cited record."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_elss",
+        "intent": "exit_load",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Nil",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — एग्ज़िट लोड: Nil (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_elss",
+        "intent": "launch_date",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "01-Jan-2013",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — Plan launch date: 01-Jan-2013 (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_elss",
+        "intent": "launch_date",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "01-Jan-2013",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — प्लान लॉन्च की तारीख: 01-Jan-2013 (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_elss",
+        "intent": "fund_managers",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Mittul Kalawadia, Sharmila D'Silva, Priyanka Khandelwal",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — Listed fund managers: Mittul Kalawadia, Sharmila D'Silva, Priyanka Khandelwal (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_elss",
+        "intent": "fund_managers",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Mittul Kalawadia, Sharmila D'Silva, Priyanka Khandelwal",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — सूचीबद्ध फ़ंड प्रबंधक: Mittul Kalawadia, Sharmila D'Silva, Priyanka Khandelwal (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_elss",
+        "intent": "ter",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "1.20%",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": "2026-12-08",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — Expense ratio: 1.20% (as of 2026-12-08)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-12-08",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_elss",
+        "intent": "ter",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "1.20%",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": "2026-12-08",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — व्यय अनुपात: 1.20% (प्रकाशित तारीख 2026-12-08)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-12-08",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_elss",
+        "intent": "scheme_riskometer",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Very High Risk",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — Risk level: Very High Risk (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_elss",
+        "intent": "scheme_riskometer",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Very High Risk",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — जोखिम स्तर: Very High Risk (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_elss",
+        "intent": "elss_lock_in",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "3 years",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "en",
+        "sentences": [
+          "Groq could not confirm an answer from the cited record."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_elss",
+        "intent": "elss_lock_in",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "3 years",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — लॉक-इन: 3 years (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_elss",
+        "intent": "top_holdings",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "ICICI Bank Ltd (8.94%), HDFC Bank Ltd (8.12%), Axis Bank Ltd (5.85%), Reliance Industries Ltd (5.48%), Avenue Supermarts Ltd (5.01%)",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": "2026-11-30",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential ELSS Tax Saver Fund · Direct Growth — Five largest disclosed holdings: ICICI Bank Ltd (8.94%), HDFC Bank Ltd (8.12%), Axis Bank Ltd (5.85%), Reliance Industries Ltd (5.48%), Avenue Supermarts Ltd (5.01%) (as of 2026-11-30)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-11-30",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_elss",
+        "intent": "top_holdings",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "ICICI Bank Ltd (8.94%), HDFC Bank Ltd (8.12%), Axis Bank Ltd (5.85%), Reliance Industries Ltd (5.48%), Avenue Supermarts Ltd (5.01%)",
+        "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth",
+        "period": "2026-11-30",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "hi",
+        "sentences": [
+          "Groq से उत्तर की पुष्टि नहीं हुई।"
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential ELSS Tax Saver Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-11-30",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_liquid",
+        "intent": "nav",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹426.5366",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": "2026-12-09",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Liquid Fund · Direct Growth — NAV per unit: ₹426.5366 (as of 2026-12-09)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "as_of": "2026-12-09",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_liquid",
+        "intent": "nav",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹426.5366",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": "2026-12-09",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "hi",
+        "sentences": [
+          "Groq से उत्तर की पुष्टि नहीं हुई।"
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "as_of": "2026-12-09",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_liquid",
+        "intent": "aum",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹66,449.19 crore",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Liquid Fund · Direct Growth — Fund size: ₹66,449.19 crore (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_liquid",
+        "intent": "aum",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹66,449.19 crore",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "hi",
+        "sentences": [
+          "Groq से उत्तर की पुष्टि नहीं हुई।"
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_liquid",
+        "intent": "minimum_sip",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹99",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Liquid Fund · Direct Growth — Minimum SIP instalment: ₹99 (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_liquid",
+        "intent": "minimum_sip",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹99",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Liquid Fund · Direct Growth — न्यूनतम SIP किस्त: ₹99 (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_liquid",
+        "intent": "minimum_lumpsum",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹99",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Liquid Fund · Direct Growth — Minimum lump sum: ₹99 (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_liquid",
+        "intent": "minimum_lumpsum",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹99",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Liquid Fund · Direct Growth — न्यूनतम एकमुश्त निवेश: ₹99 (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_liquid",
+        "intent": "category",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Debt / Liquid",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Liquid Fund · Direct Growth — Category: Debt / Liquid (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_liquid",
+        "intent": "category",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Debt / Liquid",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Liquid Fund · Direct Growth — श्रेणी: Debt / Liquid (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_liquid",
+        "intent": "primary_benchmark",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "CRISIL Liquid Debt A-I Index",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Liquid Fund · Direct Growth — Benchmark: CRISIL Liquid Debt A-I Index (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_liquid",
+        "intent": "primary_benchmark",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "CRISIL Liquid Debt A-I Index",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "hi",
+        "sentences": [
+          "Groq से उत्तर की पुष्टि नहीं हुई।"
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_liquid",
+        "intent": "exit_load",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Exit load of 0.0070% if redeemed within 1 day, 0.0065% if redeemed within 2 days, 0.0060% if redeemed within 3 days, 0.0055% if redeemed within 4 days, 0.0050% if redeemed within 5 days, 0.0045% if redeemed within 6 days.",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "en",
+        "sentences": [
+          "Groq could not confirm an answer from the cited record."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_liquid",
+        "intent": "exit_load",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Exit load of 0.0070% if redeemed within 1 day, 0.0065% if redeemed within 2 days, 0.0060% if redeemed within 3 days, 0.0055% if redeemed within 4 days, 0.0050% if redeemed within 5 days, 0.0045% if redeemed within 6 days.",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Liquid Fund · Direct Growth — एग्ज़िट लोड: Exit load of 0.0070% if redeemed within 1 day, 0.0065% if redeemed within 2 days, 0.0060% if redeemed within 3 days, 0.0055% if redeemed within 4 days, 0.0050% if redeemed within 5 days, 0.0045% if redeemed within 6 days. (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_liquid",
+        "intent": "launch_date",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "01-Jan-2013",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "en",
+        "sentences": [
+          "Groq could not confirm an answer from the cited record."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_liquid",
+        "intent": "launch_date",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "01-Jan-2013",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Liquid Fund · Direct Growth — प्लान लॉन्च की तारीख: 01-Jan-2013 (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_liquid",
+        "intent": "fund_managers",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Sharmila D'Silva, Darshil Dedhia, Nikhil Kabra",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "en",
+        "sentences": [
+          "Groq could not confirm an answer from the cited record."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_liquid",
+        "intent": "fund_managers",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Sharmila D'Silva, Darshil Dedhia, Nikhil Kabra",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Liquid Fund · Direct Growth — सूचीबद्ध फ़ंड प्रबंधक: Sharmila D'Silva, Darshil Dedhia, Nikhil Kabra (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_liquid",
+        "intent": "ter",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "0.20%",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": "2026-12-08",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Liquid Fund · Direct Growth — Expense ratio: 0.20% (as of 2026-12-08)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "as_of": "2026-12-08",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_liquid",
+        "intent": "ter",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "0.20%",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": "2026-12-08",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "hi",
+        "sentences": [
+          "Groq से उत्तर की पुष्टि नहीं हुई।"
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "as_of": "2026-12-08",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_liquid",
+        "intent": "scheme_riskometer",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Moderate Risk",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Liquid Fund · Direct Growth — Risk level: Moderate Risk (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_liquid",
+        "intent": "scheme_riskometer",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Moderate Risk",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Liquid Fund · Direct Growth — जोखिम स्तर: Moderate Risk (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_liquid",
+        "intent": "top_holdings",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Repo (11.74%), Reverse Repo (5.25%), 91 DAYS TBILL RED 10-12-2026 (5.15%), National Bank For Agriculture & Rural Development (11-Dec-2026) ** (3.00%), \"RELIANCE RETAIL VENTURES LIMITED 91D CP 26FEB27\" (2.59%)",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": "2026-11-30",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Liquid Fund · Direct Growth — Five largest disclosed holdings: Repo (11.74%), Reverse Repo (5.25%), 91 DAYS TBILL RED 10-12-2026 (5.15%), National Bank For Agriculture & Rural Development (11-Dec-2026) ** (3.00%), \"RELIANCE RETAIL VENTURES LIMITED 91D CP 26FEB27\" (2.59%) (as of 2026-11-30)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "as_of": "2026-11-30",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_liquid",
+        "intent": "top_holdings",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Repo (11.74%), Reverse Repo (5.25%), 91 DAYS TBILL RED 10-12-2026 (5.15%), National Bank For Agriculture & Rural Development (11-Dec-2026) ** (3.00%), \"RELIANCE RETAIL VENTURES LIMITED 91D CP 26FEB27\" (2.59%)",
+        "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth",
+        "period": "2026-11-30",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Liquid Fund · Direct Growth — पाँच सबसे बड़ी प्रकाशित होल्डिंग: Repo (11.74%), Reverse Repo (5.25%), 91 DAYS TBILL RED 10-12-2026 (5.15%), National Bank For Agriculture & Rural Development (11-Dec-2026) ** (3.00%), \"RELIANCE RETAIL VENTURES LIMITED 91D CP 26FEB27\" (2.59%) (प्रकाशित तारीख 2026-11-30)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Liquid Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-liquid-fund-direct-plan-growth"
+        },
+        "source_date": {
+          "as_of": "2026-11-30",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "nav",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹92.3",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": "2026-12-09",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Balanced Advantage Fund · Direct Growth — NAV per unit: ₹92.3 (as of 2026-12-09)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-12-09",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "nav",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹92.3",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": "2026-12-09",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "hi",
+        "sentences": [
+          "Groq से उत्तर की पुष्टि नहीं हुई।"
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-12-09",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "aum",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹71,892.46 crore",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Balanced Advantage Fund · Direct Growth — Fund size: ₹71,892.46 crore (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "aum",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹71,892.46 crore",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Balanced Advantage Fund · Direct Growth — फ़ंड का आकार: ₹71,892.46 crore (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "minimum_sip",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹100",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "en",
+        "sentences": [
+          "Groq could not confirm an answer from the cited record."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "minimum_sip",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹100",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Balanced Advantage Fund · Direct Growth — न्यूनतम SIP किस्त: ₹100 (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "minimum_lumpsum",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹500",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Balanced Advantage Fund · Direct Growth — Minimum lump sum: ₹500 (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "minimum_lumpsum",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹500",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "hi",
+        "sentences": [
+          "Groq से उत्तर की पुष्टि नहीं हुई।"
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "category",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Hybrid / Dynamic Asset Allocation",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Balanced Advantage Fund · Direct Growth — Category: Hybrid / Dynamic Asset Allocation (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "category",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Hybrid / Dynamic Asset Allocation",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "hi",
+        "sentences": [
+          "Groq से उत्तर की पुष्टि नहीं हुई।"
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "primary_benchmark",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "CRISIL Hybrid 50+50 Moderate Index",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Balanced Advantage Fund · Direct Growth — Benchmark: CRISIL Hybrid 50+50 Moderate Index (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "primary_benchmark",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "CRISIL Hybrid 50+50 Moderate Index",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Balanced Advantage Fund · Direct Growth — बेंचमार्क: CRISIL Hybrid 50+50 Moderate Index (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "exit_load",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Exit Load for units in excess of 30% of the investment,1% will be charged for redemption within 1 year.",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Balanced Advantage Fund · Direct Growth — Exit load: Exit Load for units in excess of 30% of the investment,1% will be charged for redemption within 1 year. (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "exit_load",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Exit Load for units in excess of 30% of the investment,1% will be charged for redemption within 1 year.",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "hi",
+        "sentences": [
+          "Groq से उत्तर की पुष्टि नहीं हुई।"
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "launch_date",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "01-Jan-2013",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Balanced Advantage Fund · Direct Growth — Plan launch date: 01-Jan-2013 (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "launch_date",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "01-Jan-2013",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Balanced Advantage Fund · Direct Growth — प्लान लॉन्च की तारीख: 01-Jan-2013 (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "fund_managers",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Sharmila D'Silva, Rajat Chandak, Akhil Kakkar, Sri Sharma, Manish Banthia",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Balanced Advantage Fund · Direct Growth — Listed fund managers: Sharmila D'Silva, Rajat Chandak, Akhil Kakkar, Sri Sharma, Manish Banthia (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "fund_managers",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Sharmila D'Silva, Rajat Chandak, Akhil Kakkar, Sri Sharma, Manish Banthia",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "hi",
+        "sentences": [
+          "Groq से उत्तर की पुष्टि नहीं हुई।"
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "ter",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "1.02%",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": "2026-12-08",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Balanced Advantage Fund · Direct Growth — Expense ratio: 1.02% (as of 2026-12-08)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-12-08",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "ter",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "1.02%",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": "2026-12-08",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Balanced Advantage Fund · Direct Growth — व्यय अनुपात: 1.02% (प्रकाशित तारीख 2026-12-08)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-12-08",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "scheme_riskometer",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Very High Risk",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "en",
+        "sentences": [
+          "Groq could not confirm an answer from the cited record."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "scheme_riskometer",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Very High Risk",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Balanced Advantage Fund · Direct Growth — जोखिम स्तर: Very High Risk (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "top_holdings",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "TVS Motor Company Ltd (6.59%), ICICI Bank Ltd (4.39%), Repo (3.81%), HDFC Bank Ltd (3.33%), Others IRS (3.13%)",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": "2026-10-31",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "en",
+        "sentences": [
+          "Groq could not confirm an answer from the cited record."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-10-31",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_balanced_advantage",
+        "intent": "top_holdings",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "TVS Motor Company Ltd (6.59%), ICICI Bank Ltd (4.39%), Repo (3.81%), HDFC Bank Ltd (3.33%), Others IRS (3.13%)",
+        "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
+        "period": "2026-10-31",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Balanced Advantage Fund · Direct Growth — पाँच सबसे बड़ी प्रकाशित होल्डिंग: TVS Motor Company Ltd (6.59%), ICICI Bank Ltd (4.39%), Repo (3.81%), HDFC Bank Ltd (3.33%), Others IRS (3.13%) (प्रकाशित तारीख 2026-10-31)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Balanced Advantage Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-10-31",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "nav",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹274.9043",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": "2026-12-09",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "en",
+        "sentences": [
+          "Groq could not confirm an answer from the cited record."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-12-09",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "nav",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹274.9043",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": "2026-12-09",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — प्रति यूनिट NAV: ₹274.9043 (प्रकाशित तारीख 2026-12-09)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-12-09",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "aum",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹18,878.13 crore",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — Fund size: ₹18,878.13 crore (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "aum",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹18,878.13 crore",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — फ़ंड का आकार: ₹18,878.13 crore (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "minimum_sip",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹100",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — Minimum SIP instalment: ₹100 (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "minimum_sip",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹100",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — न्यूनतम SIP किस्त: ₹100 (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "minimum_lumpsum",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹100",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — Minimum lump sum: ₹100 (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "minimum_lumpsum",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "₹100",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — न्यूनतम एकमुश्त निवेश: ₹100 (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "category",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Equity / Large Cap",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — Category: Equity / Large Cap (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "category",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Equity / Large Cap",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — श्रेणी: Equity / Large Cap (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "primary_benchmark",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "NIFTY 50 Total Return Index",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — Benchmark: NIFTY 50 Total Return Index (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "primary_benchmark",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "NIFTY 50 Total Return Index",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — बेंचमार्क: NIFTY 50 Total Return Index (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "exit_load",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Nil",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — Exit load: Nil (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "exit_load",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Nil",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "hi",
+        "sentences": [
+          "Groq से उत्तर की पुष्टि नहीं हुई।"
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "launch_date",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "01-Jan-2013",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "en",
+        "sentences": [
+          "Groq could not confirm an answer from the cited record."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "launch_date",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "01-Jan-2013",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — प्लान लॉन्च की तारीख: 01-Jan-2013 (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "fund_managers",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Nishit Patel, Ajay Kumar Solanki, Ashwini Jemin Bharucha, Venus Ahuja",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — Listed fund managers: Nishit Patel, Ajay Kumar Solanki, Ashwini Jemin Bharucha, Venus Ahuja (page checked 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "fund_managers",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Nishit Patel, Ajay Kumar Solanki, Ashwini Jemin Bharucha, Venus Ahuja",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — सूचीबद्ध फ़ंड प्रबंधक: Nishit Patel, Ajay Kumar Solanki, Ashwini Jemin Bharucha, Venus Ahuja (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "ter",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "0.23%",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": "2026-12-08",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "en",
+        "sentences": [
+          "Groq could not confirm an answer from the cited record."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-12-08",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "ter",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "0.23%",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": "2026-12-08",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — व्यय अनुपात: 0.23% (प्रकाशित तारीख 2026-12-08)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-12-08",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "scheme_riskometer",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Very High Risk",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "en",
+        "sentences": [
+          "Groq could not confirm an answer from the cited record."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "scheme_riskometer",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "Very High Risk",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — जोखिम स्तर: Very High Risk (पेज देखा गया 2026-12-10)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "top_holdings",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "HDFC Bank Ltd (11.09%), ICICI Bank Ltd (9.99%), Reliance Industries Ltd (7.65%), Bharti Airtel Ltd (5.40%), Larsen & Toubro Ltd (4.07%)",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": "2026-11-30",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "en",
+        "sentences": [
+          "Groq could not confirm an answer from the cited record."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-11-30",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": false
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_nifty_50_index",
+        "intent": "top_holdings",
+        "plan": "Direct Plan"
+      },
+      "expected": {
+        "value": "HDFC Bank Ltd (11.09%), ICICI Bank Ltd (9.99%), Reliance Industries Ltd (7.65%), Bharti Airtel Ltd (5.40%), Larsen & Toubro Ltd (4.07%)",
+        "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth",
+        "period": "2026-11-30",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "Groww · ICICI Prudential Nifty 50 Index Fund · Direct Growth — पाँच सबसे बड़ी प्रकाशित होल्डिंग: HDFC Bank Ltd (11.09%), ICICI Bank Ltd (9.99%), Reliance Industries Ltd (7.65%), Bharti Airtel Ltd (5.40%), Larsen & Toubro Ltd (4.07%) (प्रकाशित तारीख 2026-11-30)."
+        ],
+        "source": {
+          "title": "Groww · ICICI Prudential Nifty 50 Index Fund",
+          "url": "https://groww.in/mutual-funds/icici-prudential-nifty-index-fund-direct-growth"
+        },
+        "source_date": {
+          "as_of": "2026-11-30",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "intent": "statement",
+        "document_type": "realised_capital_gains"
+      },
+      "expected": {
+        "value": "CAMS",
+        "url": "https://www.camsonline.com/Investors/Statements/Capital-Gain%26Capital-Loss-statement",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "Open the CAMS Capital Gain / Loss Statement form, choose the financial year and mutual fund, and submit the request on CAMS. CAMS emails the encrypted statement to the address registered in your folio."
+        ],
+        "source": {
+          "title": "CAMS Capital Gain / Loss Statement",
+          "url": "https://www.camsonline.com/Investors/Statements/Capital-Gain%26Capital-Loss-statement"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-09"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "intent": "statement",
+        "document_type": "realised_capital_gains"
+      },
+      "expected": {
+        "value": "CAMS",
+        "url": "https://www.camsonline.com/Investors/Statements/Capital-Gain%26Capital-Loss-statement",
+        "period": null,
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "CAMS के Capital Gain / Loss Statement फ़ॉर्म में वित्त वर्ष और म्यूचुअल फ़ंड चुनें और अनुरोध वहीं जमा करें। CAMS एन्क्रिप्टेड स्टेटमेंट आपके फ़ोलियो में पंजीकृत ईमेल पते पर भेजता है।"
+        ],
+        "source": {
+          "title": "CAMS Capital Gain / Loss Statement",
+          "url": "https://www.camsonline.com/Investors/Statements/Capital-Gain%26Capital-Loss-statement"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-09"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "intent": "statement",
+        "document_type": "account"
+      },
+      "expected": {
+        "value": null,
+        "url": null,
+        "period": null,
+        "status": "insufficient_evidence"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "en",
+        "sentences": [
+          "I could not verify statement instructions from the available disclosures."
+        ],
+        "source": {
+          "title": "SEBI education",
+          "url": "https://investor.sebi.gov.in/understanding_mf.html"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-08"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "intent": "statement",
+        "document_type": "account"
+      },
+      "expected": {
+        "value": null,
+        "url": null,
+        "period": null,
+        "status": "insufficient_evidence"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "hi",
+        "sentences": [
+          "स्टेटमेंट प्राप्त करने की प्रक्रिया की पुष्टि उपलब्ध स्रोतों से नहीं हो सकी।"
+        ],
+        "source": {
+          "title": "SEBI education",
+          "url": "https://investor.sebi.gov.in/understanding_mf.html"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-08"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "intent": "statement",
+        "document_type": "elss_tax"
+      },
+      "expected": {
+        "value": null,
+        "url": null,
+        "period": null,
+        "status": "insufficient_evidence"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "en",
+        "sentences": [
+          "I could not verify statement instructions from the available disclosures."
+        ],
+        "source": {
+          "title": "SEBI education",
+          "url": "https://investor.sebi.gov.in/understanding_mf.html"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-08"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "intent": "statement",
+        "document_type": "elss_tax"
+      },
+      "expected": {
+        "value": null,
+        "url": null,
+        "period": null,
+        "status": "insufficient_evidence"
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "language": "hi",
+        "sentences": [
+          "स्टेटमेंट प्राप्त करने की प्रक्रिया की पुष्टि उपलब्ध स्रोतों से नहीं हो सकी।"
+        ],
+        "source": {
+          "title": "SEBI education",
+          "url": "https://investor.sebi.gov.in/understanding_mf.html"
+        },
+        "source_date": {
+          "last_verified_on": "2026-12-08"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "en",
+        "scheme_id": "icici_elss",
+        "intent": "elss_lock_in",
+        "reporting_period": "2026-05"
+      },
+      "expected": {
+        "value": "3",
+        "url": "https://digitalfactsheet.icicipruamc.com/fact/pdf/fund-factsheet-for-may-2026.pdf#page=22",
+        "period": "2026-05",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "en",
+        "sentences": [
+          "The May 2026 factsheet gives a statutory lock-in of 3 years for the ELSS Tax Saver Fund."
+        ],
+        "source": {
+          "title": "AMC May 2026 factsheet",
+          "url": "https://digitalfactsheet.icicipruamc.com/fact/pdf/fund-factsheet-for-may-2026.pdf#page=22"
+        },
+        "source_date": {
+          "as_of": "2026-05",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    },
+    {
+      "query": {
+        "language": "hi",
+        "scheme_id": "icici_elss",
+        "intent": "elss_lock_in",
+        "reporting_period": "2026-05"
+      },
+      "expected": {
+        "value": "3",
+        "url": "https://digitalfactsheet.icicipruamc.com/fact/pdf/fund-factsheet-for-may-2026.pdf#page=22",
+        "period": "2026-05",
+        "status": "evidence_found"
+      },
+      "actual": {
+        "status": "evidence_found",
+        "language": "hi",
+        "sentences": [
+          "मई 2026 की फ़ैक्टशीट के अनुसार ELSS Tax Saver Fund की लॉक-इन अवधि 3 साल थी।"
+        ],
+        "source": {
+          "title": "AMC May 2026 factsheet",
+          "url": "https://digitalfactsheet.icicipruamc.com/fact/pdf/fund-factsheet-for-may-2026.pdf#page=22"
+        },
+        "source_date": {
+          "as_of": "2026-05",
+          "last_verified_on": "2026-12-10"
+        }
+      },
+      "pass": true
+    }
+  ]
+}
