@@ -19,7 +19,6 @@ Choose English or Hindi, explore scheme categories, or select one of the six
 sample questions. The welcome screen brings common questions and the chat
 composer together in a clean, responsive workspace.
 
-SCREENSHOT 1: Add docs/images/welcome-desktop.png, then uncomment:
 ![Desktop welcome screen with language controls, scheme categories, and six sample questions.](docs/images/welcome-desktop.png)
 
 ### Answers with evidence
@@ -28,7 +27,6 @@ Each answer card displays the response, a link to the cited source, and its
 source date. A Copy button makes it easy to reuse the answer, while follow-up
 questions can continue the current scheme context.
 
-SCREENSHOT 2: Add docs/images/factual-answer.png, then uncomment:
 ![A factual answer with its source link, date, and Copy button.](docs/images/factual-answer.png)
 
 ### English and Hindi, on desktop and mobile
@@ -38,7 +36,6 @@ On smaller screens, the layout adapts to touch interaction with a bottom
 composer and readable answer cards. Some source-derived names and descriptions
 remain in their published language.
 
-SCREENSHOT 3: Add docs/images/hindi-mobile.png, then uncomment:
 ![Mobile Hindi interface showing a scheme question and its cited answer.](docs/images/hindi-mobile.png)
 
 ### Facts-first conversations
@@ -48,11 +45,7 @@ recommendation. Personal-information checks run in the browser: detected
 sensitive input is discarded before transmission, and a warning appears above
 the composer.
 
-SCREENSHOT 4 (optional): Add docs/images/privacy-warning.png, then uncomment:
 ![An amber privacy warning above the composer, with no sensitive input displayed.](docs/images/privacy-warning.png)
-
-See the [screenshot guide](docs/images/README.md) for exactly what to capture
-and where to place each image.
 
 ## What you can ask
 
