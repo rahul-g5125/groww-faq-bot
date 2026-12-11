@@ -4,7 +4,6 @@
   "type": "module",
   "engines": { "node": "22.x" },
   "scripts": {
-    "build": "npm --prefix web run build",
-    "test:proxy": "node --test tests/proxy.test.mjs"
+    "build": "npm --prefix web run build"
   }
 }

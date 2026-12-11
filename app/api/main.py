@@ -45,10 +45,14 @@ def reviewed_reference(question, scheme, sources):
 
 
 def create_app(db_path=None, web_dir=None):
+    from app.storage import bundle
     database = Path(db_path or os.getenv("SQLITE_PATH", ROOT / ".runtime/catalogue.db"))
     catalogue = json.loads((ROOT / "reports/catalogue.json").read_text())
+    if bundle.enabled():
+        database = bundle.database()
+        catalogue = bundle.evidence()["catalogue"]
     schemes = {s["id"]: s for s in catalogue["schemes"]}
-    registry = read_registry()
+    registry = bundle.evidence()["registry"] if bundle.enabled() else read_registry()
     sources = {s["url"]: s for s in registry["sources"]}
 
     @asynccontextmanager

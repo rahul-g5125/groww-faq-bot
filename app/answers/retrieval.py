@@ -113,6 +113,13 @@ def retrieve(db_path, q, scheme, model=None, client=None):
         parents = {p:recover_parent(db,p) for p in candidates}
         if len({tuple(row["text"] for row in block) for block in parents.values()}) != 1:
             return None
+        from app.storage import bundle
+        if bundle.enabled():
+            # The bounded intent plus scheme/variant/period filters above select
+            # a unique highest-authority passage. No semantic search is claimed
+            # in snapshot mode; the unchanged answer validator still applies.
+            parent = sorted(candidates)[0]
+            return candidates[parent], parents[parent]
         vector = (model or encoder()).query(canonical(q,(scheme or {}).get("name","")))
         def query(http):
             cid = http.get(ROUTE+"/"+collection).raise_for_status().json()["id"]

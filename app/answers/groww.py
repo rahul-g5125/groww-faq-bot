@@ -64,6 +64,9 @@ def _supplemental(database, question, scheme, sources):
 
 
 def indexed_record(database, key):
+    from app.storage import bundle
+    if bundle.enabled():
+        return bundle.record(key)
     with closing(connect(database)) as db:
         active = db.execute("SELECT collection FROM groww_index WHERE singleton=1").fetchone()
     if not active:

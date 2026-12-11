@@ -18,10 +18,20 @@ states. The six existing example questions in each language are preserved.
 stamp duty and supplemental scheme facts/FAQs. Exact records come from the
 active Groww collection and are confirmed by Groq.
 
-Vercel serves `web/dist` and two Node API proxies (`api/ask.mjs`,
-`api/catalogue.mjs`). `BACKEND_URL` points to a separately hosted FastAPI service.
-SQLite, Chroma, local E5 assets and daily ingestion remain on that persistent
-backend host. See [deployment instructions](docs/DEPLOYMENT.md).
+Vercel serves `web/dist` and the Python ASGI entry point `api/index.py`.
+It sets `EVIDENCE_MODE=bundle`, loads the exported public evidence snapshot, and
+restores its SQL into ephemeral per-instance storage. No `BACKEND_URL` is needed.
+`GROQ_API_KEY` remains a server-side environment variable.
+
+In Vercel mode, Groww records use exact IDs, SEBI passages are selected at export,
+and official disclosures use the existing metadata/freshness/authority filters
+to select an unambiguous passage without live semantic search. Groq confirmation
+is unchanged. Counters are ephemeral. Source refresh requires local ingestion,
+`python -m ops.export_serverless`, and redeployment; it is not a Vercel cron job.
+
+The remaining architecture sections describe the original local Chroma-backed
+ingestion and serving mode, which remains available. See
+[deployment instructions](docs/DEPLOYMENT.md) for the Vercel runtime.
 
 ---
 

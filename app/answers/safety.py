@@ -34,6 +34,13 @@ def lookup(database, question, client=None):
     """Return one guidance record, its approved wording and its public source."""
     if question.intent not in QUERIES:
         return None
+    from app.storage import bundle
+    if bundle.enabled():
+        row = bundle.evidence()["guidance"].get(question.intent)
+        if row is None:
+            return None
+        return (row["id"], row["passage"], APPROVED[question.intent][question.language],
+                row["source"], row["checked_on"])
     with closing(connect(database)) as db:
         active = db.execute("SELECT collection FROM safety_index WHERE singleton=1").fetchone()
     if not active:

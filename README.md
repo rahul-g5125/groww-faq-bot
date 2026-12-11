@@ -90,9 +90,9 @@ execute transactions, or calculate and compare returns.
 2. **Send bounded fields.** The API receives structured fields—not the raw
    chat text. For example, a stamp-duty question becomes a `groww_fact`
    request with the `stamp_duty` topic.
-3. **Retrieve applicable evidence.** FastAPI routes the request to the active
-   Groww, official-disclosure, or SEBI-guidance collection. SQLite tracks
-   catalogue metadata and active collection/release pointers.
+3. **Retrieve applicable evidence.** FastAPI selects the matching Groww,
+   official-disclosure, or SEBI-guidance record. Vercel uses a packaged snapshot
+   of the published evidence; local ingestion uses Chroma and SQLite.
 4. **Confirm the answer.** Groq receives the selected passage and approved
    wording. The backend accepts only the expected answer and evidence IDs.
    Groq does not browse the web.
@@ -108,33 +108,35 @@ during each chat request.
 ```mermaid
 flowchart TD
     User[User question] --> UI[React UI and local resolver]
-    UI -->|Bounded fields| Proxy[Vercel API proxy]
-    Proxy --> API[FastAPI on persistent backend]
-    API <--> SQL[(SQLite: catalogue and active pointers)]
-    API --> Chroma[(Chroma: indexed public evidence)]
-    Chroma --> Confirm[Groq answer confirmation]
+    UI -->|Bounded fields| API[FastAPI on Vercel]
+    API --> Bundle[Published evidence snapshot]
+    Bundle --> Confirm[Groq answer confirmation]
     Confirm --> API
     API -->|Answer, source and date| UI
 
     Sources[Registered Groww, AMC, AMFI and SEBI sources] --> Ingest[Ingestion and refresh jobs]
     Ingest --> E5[Local multilingual E5 embeddings]
-    E5 --> Chroma
-    Ingest --> SQL
+    E5 --> Chroma[(Local Chroma and SQLite)]
+    Chroma --> Export[Export and redeploy]
+    Export --> Bundle
 ```
 
-Locally, FastAPI serves the frontend and API on one origin. In the Vercel
-deployment, the frontend and proxy functions run on Vercel, while the Python
-service, SQLite, Chroma, and embedding assets remain on a persistent backend
-host.
+The frontend and Python backend both run on Vercel. Published public evidence is
+bundled with the deployment; SQLite is restored into temporary per-instance
+storage. Exact-key and metadata-filtered retrieval replace live vector search
+in this mode. Groq confirmation and source attribution remain in place.
+
+Chroma and E5 run during local ingestion, not on Vercel. New source data becomes
+available online only after exporting and redeploying the snapshot.
 
 | Layer               | Technology                                               |
 | ------------------- | -------------------------------------------------------- |
 | Interface           | React, TypeScript, Vite, responsive CSS                  |
 | API                 | Python, FastAPI, Pydantic                                |
-| Evidence storage    | Chroma and SQLite                                        |
-| Embeddings          | Local multilingual E5 via ONNX                           |
+| Evidence storage    | Bundled snapshot on Vercel; Chroma and SQLite locally     |
+| Embeddings          | Local multilingual E5 via ONNX during ingestion/export   |
 | Answer confirmation | Groq                                                     |
-| Deployment          | Vercel frontend/proxy; Docker-capable persistent backend |
+| Deployment          | Vercel frontend and Python serverless backend           |
 
 For detailed routing, evidence checks, and refresh behaviour, see
 [`architecture.md`](architecture.md).
@@ -167,13 +169,14 @@ Before starting the API:
 
 Open **http://localhost:8000**. A fresh checkout does not include the active
 database, embedding weights, or Chroma volumes; it needs ingestion before
-current-fact queries can be answered.
+Chroma-backed queries can be answered. To use the packaged evidence instead,
+run `EVIDENCE_MODE=bundle .venv/bin/python -m app.serve`; this mode needs
+`GROQ_API_KEY` but no Chroma service or model weights.
 
 ### Checks
 
 ```sh
 npm run build
-npm run test:proxy
 .venv/bin/python -m unittest discover -s tests
 ```
 
@@ -182,24 +185,21 @@ npm run test:proxy
 Import the repository into Vercel with the **repository root** as the Root
 Directory. The checked-in `vercel.json` configures the build and output.
 
-Set **`BACKEND_URL`** on Vercel to the HTTPS origin of your hosted FastAPI
-service. Keep **`GROQ_API_KEY`** on the backend only.
-
-**Vercel alone does not host the persistent Python/Chroma backend.** See the
-[deployment guide](docs/DEPLOYMENT.md) for prerequisites and verification steps.
+Set **`GROQ_API_KEY`** as a server-side environment variable on Vercel.
+No `BACKEND_URL` is required. See the [deployment guide](docs/DEPLOYMENT.md)
+for snapshot updates, limitations, and verification steps.
 
 ## Project structure
 
 ```text
 web/             React interface and local question resolver
 app/             Python API, retrieval, ingestion, and storage
-api/             Vercel API endpoints
-server/          Shared Vercel-to-backend proxy
-data/            Identity extracts and disclosure rules
+api/             Vercel Python entry point
+data/            Public evidence snapshot, identity extracts and disclosure rules
 reports/         Catalogue and evidence reports
-tests/           Automated backend and proxy checks
+tests/           Automated backend and serverless checks
 evaluations/     Retrieval and browser evaluation scripts
-ops/             Scheduled refresh tooling
+ops/             Scheduled refresh and serverless export tooling
 docs/            Deployment guide, screenshot guide, and archived plans
 sources.json     Registered public sources
 architecture.md  Detailed architecture

@@ -1,0 +1,16 @@
+.env
+.env.*
+.runtime/
+.venv/
+.git/
+node_modules/
+web/node_modules/
+web/dist/
+reports/*
+!reports/catalogue.json
+evaluations/
+tests/
+ops/
+docs/
+*.log
+__pycache__/
